@@ -24,7 +24,7 @@ namespace AppCrud.Data
                 tb.HasKey(e => e.IdEmpleado); // Clave primaria
                 tb.Property(e => e.IdEmpleado).UseIdentityColumn().ValueGeneratedOnAdd(); // Generación automática del Id
                 tb.Property(e => e.NombreCompleto).IsRequired().HasMaxLength(50);
-                //tb.Property(e => e.Correo).IsRequired().HasMaxLength(50);
+                tb.Property(e => e.Correo).IsRequired().HasMaxLength(50);
                 //tb.Property(e => e.FechaContrato).IsRequired();
                 //tb.Property(e => e.Activo).IsRequired();
             });

@@ -34,7 +34,9 @@ namespace AppCrud.Migrations
                         .HasColumnType("bit");
 
                     b.Property<string>("Correo")
-                        .HasColumnType("nvarchar(max)");
+                        .IsRequired()
+                        .HasMaxLength(50)
+                        .HasColumnType("nvarchar(50)");
 
                     b.Property<DateOnly>("FechaContrato")
                         .HasColumnType("date");
